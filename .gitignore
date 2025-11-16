@@ -1,0 +1,8 @@
+out/
+*.class
+.vscode/
+Thumbs.db
+.DS_Store
+.idea/
+*.iml
+
