@@ -1,4 +1,4 @@
-# OOP Assignment 1 — Wikipedia Console Search (Java 17 + Gson)
+# Wikipedia Console Search (Java 17 + Gson)
 
 A small console app that reads a search term, queries the MediaWiki (Wikipedia) API, prints a numbered list of results, and opens the selected article in the default web browser.
 
